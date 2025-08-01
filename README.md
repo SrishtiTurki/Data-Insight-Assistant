@@ -54,13 +54,3 @@ Here’s a list of Python libraries and tools used in this project:
 <img width="1920" height="1080" alt="Screenshot 2025-08-02 002407" src="https://github.com/user-attachments/assets/a319cd07-ff52-4686-8318-c8c65f24ac09" />
 
 
-
-
-
-
-
-
----
-
-## 🗂️ Folder Structure
-
